@@ -4,9 +4,9 @@
 <rect x="32" y="34" width="12" height="12" fill="#F06A43"/>
 <text x="54" y="45" font-family="'JetBrains Mono',Consolas,'Courier New',monospace" font-size="14" fill="#F06A43">OPEN SOURCE · INTERNSHIP</text>
 <text x="32" y="88" font-family="'Space Grotesk','Inter','Segoe UI',Helvetica,Arial,sans-serif" font-size="34" font-weight="700" fill="#f2f2f2">LLL Algebra</text>
-<text x="32" y="124" font-family="'Space Grotesk','Inter','Segoe UI',Helvetica,Arial,sans-serif" font-size="19" fill="#9aa3ae">A browser game that teaches algebra:</text>
-<text x="32" y="154" font-family="'Space Grotesk','Inter','Segoe UI',Helvetica,Arial,sans-serif" font-size="19" fill="#9aa3ae">13 topics, 400 levels, English/Japanese,</text>
-<text x="32" y="184" font-family="'Space Grotesk','Inter','Segoe UI',Helvetica,Arial,sans-serif" font-size="19" fill="#9aa3ae">ending in a boss battle with Chalky.</text>
+<text x="32" y="124" font-family="'Space Grotesk','Inter','Segoe UI',Helvetica,Arial,sans-serif" font-size="19" fill="#9aa3ae">A browser game that teaches algebra across 13 topics</text>
+<text x="32" y="154" font-family="'Space Grotesk','Inter','Segoe UI',Helvetica,Arial,sans-serif" font-size="19" fill="#9aa3ae">and 400 levels in English and Japanese, ending in</text>
+<text x="32" y="184" font-family="'Space Grotesk','Inter','Segoe UI',Helvetica,Arial,sans-serif" font-size="19" fill="#9aa3ae">a boss battle with Chalky in Endless mode.</text>
 <rect x="32" y="204" width="106" height="30" rx="15" fill="none" stroke="#262c36"/><text x="85.0" y="224" text-anchor="middle" font-family="'JetBrains Mono',Consolas,'Courier New',monospace" font-size="14" fill="#9aa3ae">JavaScript</text><rect x="148" y="204" width="52" height="30" rx="15" fill="none" stroke="#262c36"/><text x="174.0" y="224" text-anchor="middle" font-family="'JetBrains Mono',Consolas,'Courier New',monospace" font-size="14" fill="#9aa3ae">Vite</text><rect x="210" y="204" width="160" height="30" rx="15" fill="none" stroke="#262c36"/><text x="290.0" y="224" text-anchor="middle" font-family="'JetBrains Mono',Consolas,'Courier New',monospace" font-size="14" fill="#9aa3ae">Cloudflare Pages</text>
 <line x1="32" y1="254" x2="548" y2="254" stroke="#262c36"/>
 <text x="32" y="280" font-family="'JetBrains Mono',Consolas,'Courier New',monospace" font-size="15" fill="#F06A43">play it live →</text>

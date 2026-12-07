@@ -4,9 +4,9 @@
 <rect x="32" y="34" width="12" height="12" fill="#F06A43"/>
 <text x="54" y="45" font-family="'JetBrains Mono',Consolas,'Courier New',monospace" font-size="14" fill="#F06A43">FINAL YEAR PROJECT · TEAM OF 2</text>
 <text x="32" y="88" font-family="'Space Grotesk','Inter','Segoe UI',Helvetica,Arial,sans-serif" font-size="34" font-weight="700" fill="#f2f2f2">Smart Recipee</text>
-<text x="32" y="124" font-family="'Space Grotesk','Inter','Segoe UI',Helvetica,Arial,sans-serif" font-size="19" fill="#9aa3ae">An AI recipe recommender: snap your</text>
-<text x="32" y="154" font-family="'Space Grotesk','Inter','Segoe UI',Helvetica,Arial,sans-serif" font-size="19" fill="#9aa3ae">fridge, get Malaysian, Chinese and</text>
-<text x="32" y="184" font-family="'Space Grotesk','Inter','Segoe UI',Helvetica,Arial,sans-serif" font-size="19" fill="#9aa3ae">Indian dishes that use what you have.</text>
+<text x="32" y="124" font-family="'Space Grotesk','Inter','Segoe UI',Helvetica,Arial,sans-serif" font-size="19" fill="#9aa3ae">An AI recipe recommender: snap a photo of your fridge</text>
+<text x="32" y="154" font-family="'Space Grotesk','Inter','Segoe UI',Helvetica,Arial,sans-serif" font-size="19" fill="#9aa3ae">and get Malaysian, Chinese and Indian dishes that</text>
+<text x="32" y="184" font-family="'Space Grotesk','Inter','Segoe UI',Helvetica,Arial,sans-serif" font-size="19" fill="#9aa3ae">use the ingredients you already have.</text>
 <rect x="32" y="204" width="70" height="30" rx="15" fill="none" stroke="#262c36"/><text x="67.0" y="224" text-anchor="middle" font-family="'JetBrains Mono',Consolas,'Courier New',monospace" font-size="14" fill="#9aa3ae">Python</text><rect x="112" y="204" width="61" height="30" rx="15" fill="none" stroke="#262c36"/><text x="142.5" y="224" text-anchor="middle" font-family="'JetBrains Mono',Consolas,'Courier New',monospace" font-size="14" fill="#9aa3ae">Flask</text><rect x="183" y="204" width="169" height="30" rx="15" fill="none" stroke="#262c36"/><text x="267.5" y="224" text-anchor="middle" font-family="'JetBrains Mono',Consolas,'Courier New',monospace" font-size="14" fill="#9aa3ae">Image recognition</text>
 <line x1="32" y1="254" x2="548" y2="254" stroke="#262c36"/>
 <text x="32" y="280" font-family="'JetBrains Mono',Consolas,'Courier New',monospace" font-size="15" fill="#F06A43">read the case study →</text>
