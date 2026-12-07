@@ -19,7 +19,7 @@
 **LLL Algebra:** [play it live](https://lll-algebra.pages.dev) · [case study](https://ryanyap.pages.dev/projects/lll-algebra/) · [repo](https://github.com/LLL-development/lll-algebra)\
 **Smart Recipee:** [case study](https://ryanyap.pages.dev/projects/smart-recipee/) · [repo](https://github.com/Halol12332/smart-recipee)
 
-<sub>Both repos live on other accounts (my internship company and my FYP teammate), so they can't be pinned here.</sub>
+<sub>LLL Algebra lives on my internship company's GitHub, so it isn't pinned here.</sub>
 
 ### Tools I use
 
